@@ -149,3 +149,6 @@ nav{display:none!important}
 .links.show .extra{display:flex}
 .viewall{display:block;margin:12px auto;background:#5a12d6;color:#fff;border:0;border-radius:10px;padding:11px 22px;font-weight:800}
 @media(min-width:800px){.links{grid-template-columns:repeat(4,1fr)!important}}
+
+.form input,.form select{border:1.5px solid #c9b8f5!important;background:#fff!important;border-radius:10px!important;padding:10px!important;min-height:42px}
+header{position:sticky!important;top:0!important;z-index:999!important}
