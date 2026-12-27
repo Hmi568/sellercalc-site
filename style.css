@@ -182,3 +182,4 @@ body.dark header{background:#171233!important;color:#fff!important}
 body.dark .brand,body.dark header a,body.dark header small{color:#fff!important}
 body.dark input,body.dark select{color:#111!important}
 .app{max-width:1100px!important;margin:auto} .calc,.doc{max-width:900px;margin:auto}
+@media(min-width:800px){.app{max-width:1400px!important}body{background:#f3efff}}
