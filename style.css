@@ -174,3 +174,10 @@ label{font-size:11px!important;margin-top:4px}
 .calc h1{display:none!important}
 .calc>h3{display:none!important}
 .calc h3{display:none!important}
+
+header{gap:6px!important}header a{font-size:13px!important}
+.rn,.result,.summary{padding:8px 12px!important}
+.rn div,.result div{padding:2px 0!important;font-size:14px!important}
+body.dark header{background:#171233!important;color:#fff!important}
+body.dark .brand,body.dark header a,body.dark header small{color:#fff!important}
+body.dark input,body.dark select{color:#111!important}
