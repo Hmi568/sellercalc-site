@@ -152,3 +152,5 @@ nav{display:none!important}
 
 .form input,.form select{border:1.5px solid #c9b8f5!important;background:#fff!important;border-radius:10px!important;padding:10px!important;min-height:42px}
 header{position:sticky!important;top:0!important;z-index:999!important}
+.app{overflow:visible!important}
+body header{position:sticky!important;top:0!important;z-index:999!important;background:#fff!important}
