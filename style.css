@@ -115,3 +115,15 @@ dialog .form input,dialog .form select{display:block}
 .rh,.rf{background:#5a12d6;color:#fff;padding:12px 14px}.rh{display:flex;justify-content:space-between;align-items:center}.rh b{font-size:22px}.rf{font-size:10px;margin-top:10px}
 #rep table{width:100%;border-collapse:collapse}#rep td{padding:3px 8px}#rep td+td{text-align:right;font-weight:700}#rep tr:nth-child(odd){background:#f0eaff}#rep tr.fee{background:#ffdba8}
 .rn{background:#12833f;color:#fff;border-radius:10px;padding:10px 14px;margin:12px 0}.rn.loss{background:#c62828}.rn strong{display:block;font-size:26px}#rep p{font-size:10px;margin-top:8px}
+/* Hafiz fix 2026-12-28 mobile UI */
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+.form{grid-template-columns:1fr 1fr!important}
+.form label{min-width:0;white-space:normal!important}
+.form input,.form select{width:100%;min-width:0}
+.chips,.all-list{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}
+.chips a,.chips button,.all-list a{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid #d8ccfa;border-radius:12px;padding:12px 10px;font-weight:800;font-size:14px;color:#2a0a6b;text-decoration:none}
+@media(min-width:800px){.form{grid-template-columns:repeat(3,1fr)!important}.chips,.all-list{grid-template-columns:repeat(4,1fr)}}
+.links{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.links a{display:flex!important;align-items:center;justify-content:center;background:#fff!important;border:1.5px solid #d8ccfa;border-radius:12px!important;padding:14px 8px!important;font-weight:800;font-size:14px;color:#2a0a6b!important;text-align:center;box-shadow:0 2px 6px #1c0f5214}
+@media(min-width:800px){.links{grid-template-columns:repeat(4,1fr)}}
