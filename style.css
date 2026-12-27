@@ -129,3 +129,7 @@ html,body{overflow-x:hidden;max-width:100%}
 @media(min-width:800px){.links{grid-template-columns:repeat(4,1fr)}}
 .links{grid-template-columns:repeat(4,1fr)!important;gap:6px!important}
 .links a{padding:12px 2px!important;font-size:11px!important;border-radius:10px!important}
+.links a{flex-direction:column;gap:6px;background:var(--c,#5a12d6)!important;color:#fff!important;border:0!important}
+.links a i{width:22px;height:22px;border-radius:50%;background:#ffffff33;display:block;position:relative}
+.links a i:after{content:"▦";position:absolute;inset:0;display:grid;place-items:center;font-size:13px}
+footer a{display:block;color:#d6c8ff;padding:4px 0;font-size:13px;text-decoration:none}
