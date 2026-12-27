@@ -164,3 +164,8 @@ body header{position:fixed!important;top:0;left:0;right:0;height:64px;display:fl
 .form{gap:2px 8px!important}
 .form input,.form select{min-height:36px!important;padding:7px!important}
 label{font-size:11px!important;margin-top:4px}
+
+.form{grid-template-columns:repeat(4,1fr)!important;gap:2px 6px!important}
+.form label{font-size:10px!important}
+.form input,.form select{padding:6px 4px!important;font-size:14px!important;min-height:34px!important}
+.viewall{display:none!important}
