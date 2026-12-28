@@ -224,3 +224,16 @@ body.dark header .m{background:#262049;color:#fff}
 .ad>div{line-height:0}
 @media(max-width:767px){.ad-wide{justify-content:flex-start}.ad-wide:has(iframe)>div{height:calc((100vw - 28px) * 90 / 728);overflow:visible}}
 @media(max-width:799px){.photo{z-index:0}.hero .ht,.hero p,.pill{position:relative;z-index:3}.hero .ht{max-width:64%;font-size:21px}}
+/* responsive ads: mobile 320x50, desktop 728x90, box 300x250; collapse when empty */
+.ad:not(:has(iframe)){height:0!important;min-height:0!important;margin:0 auto!important}
+.ad iframe{border:0;display:block;margin:0 auto;transform:none!important}
+.ad-box iframe{width:300px!important;height:250px!important;max-width:100%!important}
+@media(max-width:767px){
+.ad-wide:has(iframe){height:auto!important;overflow:visible!important}
+.ad-wide:has(iframe)>div{height:auto!important}
+.ad-wide iframe{width:320px!important;height:50px!important;max-width:100%!important}
+}
+@media(min-width:768px){
+.ad-wide:has(iframe){height:auto!important;overflow:visible!important}
+.ad-wide iframe{width:728px!important;height:90px!important;max-width:100%!important}
+}
