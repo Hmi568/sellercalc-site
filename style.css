@@ -183,3 +183,44 @@ body.dark .brand,body.dark header a,body.dark header small{color:#fff!important}
 body.dark input,body.dark select{color:#111!important}
 .app{max-width:1100px!important;margin:auto} .calc,.doc{max-width:900px;margin:auto}
 @media(min-width:800px){.app{max-width:1400px!important}body{background:#f3efff}}
+
+/* Fault fixes 2026-12-28: header moon, ads, homepage widths, contact button */
+.hmenu{margin-left:auto}
+header .m{margin-left:8px;flex:none;width:36px;height:36px;border-radius:50%;background:#f1eaff;color:#2a0a6b;display:grid;place-items:center;cursor:pointer}
+body.dark header .m{background:#262049;color:#fff}
+.ad{border:0!important;background:transparent;height:auto!important;min-height:0;margin:12px auto;max-width:calc(100% - 28px);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:visible}
+.ad:has(iframe)::before{content:"Advertisement";font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#8a7bb8;margin-bottom:4px}
+.ad iframe{max-width:100%}
+.doc.tools-sec{max-width:none;margin:20px 14px;padding:0}
+.doc.tools-sec h2{padding-left:0;font-size:24px;margin:0 0 12px}
+.mailbtn{display:inline-block;background:#5a12d6;color:#fff!important;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:12px;margin:6px 0}
+@media(min-width:800px){
+ .doc.tools-sec h2{font-size:30px}
+ .tools-sec .links{gap:14px!important}
+ .tools-sec .links a{padding:28px 8px!important;font-size:18px!important;border-radius:16px!important}
+ .tools-sec .links a small{display:block!important;font-size:13px}
+ .tools-sec .links a i{font-size:34px!important}
+}
+@media(max-width:640px){
+ body header{padding:0 10px;gap:5px!important}
+ header .logo{width:32px;height:32px;padding:6px;flex:none}
+ header .brand{font-size:19px}
+ header small{display:none}
+ .hmenu{gap:9px}
+ header a{font-size:12px!important;white-space:nowrap}
+ header .m{width:30px;height:30px;font-size:19px;margin-left:2px}
+ .doc.tools-sec{margin:16px 10px}
+ .tools-sec .links{gap:6px!important}
+}
+.ad{width:100%}
+.ad-wide iframe{transform-origin:top center}
+@media(max-width:767px){
+ .ad-wide:has(iframe){height:calc((100vw - 28px)*90/728 + 20px)}
+ .ad-wide iframe{transform:scale(calc((100vw - 28px) / 728px))}
+}
+.ad-wide iframe{width:728px!important;height:90px!important;max-width:none!important}
+.ad-box iframe{width:300px!important;height:250px!important;max-width:none!important}
+@media(max-width:767px){.ad-wide:has(iframe){height:calc((100vw - 28px) * 90 / 728 + 20px)!important;overflow:hidden}}
+.ad>div{line-height:0}
+@media(max-width:767px){.ad-wide{justify-content:flex-start}.ad-wide:has(iframe)>div{height:calc((100vw - 28px) * 90 / 728);overflow:visible}}
+@media(max-width:799px){.photo{z-index:0}.hero .ht,.hero p,.pill{position:relative;z-index:3}.hero .ht{max-width:64%;font-size:21px}}
