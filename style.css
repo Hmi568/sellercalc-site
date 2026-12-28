@@ -237,3 +237,6 @@ body.dark header .m{background:#262049;color:#fff}
 .ad-wide:has(iframe){height:auto!important;overflow:visible!important}
 .ad-wide iframe{width:728px!important;height:90px!important;max-width:100%!important}
 }
+/* homepage official static ads: Adsterra responsive show/hide */
+@media(max-width:767px){.mobileHide{display:none!important}}
+@media(min-width:768px){.mobileShow{display:none!important}}
